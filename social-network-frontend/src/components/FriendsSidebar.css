@@ -1,0 +1,243 @@
+/* FriendsSidebar.css */
+.friends-sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 20px;
+  z-index: 100;
+  position: relative;
+  padding-top: 60px; /* Espaço para o TopNavbar */
+}
+
+.friends-section {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.08),
+    0 2px 8px rgba(0, 0, 0, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  flex: 1;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+.friends-section h3 {
+  margin: 0 0 20px 0;
+  color: #4a5568;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-bottom: 2px solid rgba(102, 126, 234, 0.1);
+  padding-bottom: 12px;
+  position: relative;
+}
+
+.friends-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px;
+}
+
+.loading-friends {
+  text-align: center;
+  padding: 30px 20px;
+  color: #666;
+  font-style: italic;
+}
+
+.no-friends {
+  padding: 30px 20px;
+}
+
+.empty-friends {
+  text-align: center;
+  color: #666;
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 30px 20px;
+  border: 2px dashed #ddd;
+}
+
+.empty-friends .empty-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.empty-friends p {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.empty-friends small {
+  color: #999;
+  font-size: 12px;
+}
+
+.friends-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.friend-item {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.friend-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.friend-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.friend-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.friend-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.friend-name {
+  margin: 0 0 4px 0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-username {
+  margin: 0 0 4px 0;
+  color: #666;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-status {
+  margin: 0;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.status-online, .status-offline {
+  font-size: 8px;
+}
+
+.chat-icon {
+  font-size: 18px;
+  color: #666;
+  flex-shrink: 0;
+}
+
+/* Footer da Sidebar */
+.sidebar-footer {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-top: 3px solid #667eea;
+}
+
+.user-info-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.user-avatar-mini {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.user-details-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-details-mini small {
+  color: #333;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.connection-status {
+  text-align: center;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.status-indicator {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.status-indicator.online {
+  color: #28a745;
+}
+
+.status-indicator.offline {
+  color: #6c757d;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .friends-section {
+    padding: 15px;
+  }
+  
+  .sidebar-footer {
+    padding: 12px;
+  }
+}

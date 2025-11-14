@@ -1,0 +1,34 @@
+# Arquivo de exemplo para configurações locais
+# Copie este arquivo para application-local.properties e ajuste conforme necessário
+
+# Configuração do Servidor
+server.port=8081
+
+# Database Configuration - PostgreSQL Local
+spring.datasource.url=jdbc:postgresql://localhost:5432/social_network
+spring.datasource.username=social_user
+spring.datasource.password=social_password
+
+# Redis Configuration Local
+spring.data.redis.host=localhost
+spring.data.redis.port=6379
+spring.data.redis.password=redis_password
+
+# JWT Configuration (altere em produção)
+jwt.secret=meuSecretoParaDesenvolvimentoLocal123456789
+jwt.expiration=86400000
+
+# File Upload - Diretório local
+app.file.upload-dir=uploads
+
+# Logging para desenvolvimento
+logging.level.com.socialnetwork=DEBUG
+logging.level.org.springframework.security=INFO
+logging.level.org.springframework.web.socket=DEBUG
+
+# CORS para desenvolvimento
+cors.allowed-origins=http://localhost:3000,http://localhost:3001
+
+# Configurações de desenvolvimento
+spring.jpa.show-sql=true
+spring.jpa.format-sql=true

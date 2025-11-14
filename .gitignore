@@ -1,0 +1,107 @@
+# Arquivos do Sistema Operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend (Java/Spring Boot)
+social-network-backend/target/
+social-network-backend/*.jar
+social-network-backend/*.war
+social-network-backend/*.nar
+social-network-backend/hs_err_pid*
+social-network-backend/.mvn/wrapper/maven-wrapper.jar
+social-network-backend/.mvn/wrapper/maven-wrapper.properties
+
+# Frontend (React/Node)
+social-network-frontend/node_modules/
+social-network-frontend/build/
+social-network-frontend/dist/
+social-network-frontend/.env.local
+social-network-frontend/.env.development.local
+social-network-frontend/.env.test.local
+social-network-frontend/.env.production.local
+
+# Arquivos de Upload
+social-network-backend/uploads/*
+!social-network-backend/uploads/.gitkeep
+
+# Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# Arquivos Temporários
+*.tmp
+*.temp
+.cache/
+
+# Configurações Sensíveis
+*.env
+.env.local
+.env.production
+application-local.properties
+application-prod.properties
+
+# Backup files
+*.bak
+*.backup
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.log/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
